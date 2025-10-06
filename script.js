@@ -1,7 +1,7 @@
 const products = [
-  { name: "Redmi Note 11T 5G", price: 9499, original: 22999, offer: "59% OFF", location: "BARRACKPORE" },
-  { name: "Samsung Galaxy A52S 5G", price: 7999, original: 38999, offer: "79% OFF", location: "BARUIPUR" },
-  { name: "Apple iPhone 16", price: 59999, original: 79900, offer: "25% OFF", location: "BRACK-1" }
+  { name: "Redmi Note 11T 5G", price: 9499, original: 22999, offer: "59% OFF", location: "Bolpur" },
+  { name: "Samsung Galaxy A52S 5G", price: 7999, original: 38999, offer: "79% OFF", location: "Bolpur" },
+  { name: "Apple iPhone 16", price: 59999, original: 79900, offer: "25% OFF", location: "Bolpur" }
 ];
 
 const productList = document.getElementById("product-list");
