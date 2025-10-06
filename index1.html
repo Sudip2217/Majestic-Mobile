@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Repair Services - Majestic Mobile</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">Majestic Mobile</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index1.html" class="active">Repair Services</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="repair-booking">
+    <h1>Book a Repair</h1>
+    <p>Tell us your problem. We collect your device from home or via parcel and return it safely after repair.</p>
+    <form class="repair-form">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" required>
+
+      <label for="phone">Phone Number</label>
+      <input type="text" id="phone" required>
+
+      <label for="address">Address</label>
+      <textarea id="address" required></textarea>
+
+      <label for="issue">Problem</label>
+      <select id="issue" required>
+        <option value="">Select Issue</option>
+        <option value="display">Display Broken</option>
+        <option value="charging">Charging Port Issue</option>
+        <option value="other">Other</option>
+      </select>
+
+      <label for="pickup">Pickup Option</label>
+      <select id="pickup" required>
+        <option value="">Select</option>
+        <option value="home">Home Pickup</option>
+        <option value="parcel">Parcel</option>
+      </select>
+
+      <button type="submit" class="btn">Submit Booking</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Majestic Mobile. All rights reserved.</p>
+  </footer>
+</body>
+</html>
